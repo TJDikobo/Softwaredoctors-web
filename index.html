@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Software Doctors — execution-driven software development. We are operating systems.">
+  <title>Software Doctors — We Are Operating Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-canvas">
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="bg-orbs__orb bg-orbs__orb--1"></div>
+    <div class="bg-orbs__orb bg-orbs__orb--2"></div>
+    <div class="bg-orbs__orb bg-orbs__orb--3"></div>
+    <div class="bg-orbs__orb bg-orbs__orb--4"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="nav__logo-icon">SD</span>
+        <span class="nav__logo-text">Software Doctors</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="/">Home</a></li>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#identity">Identity</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#different">Why Us</a></li>
+        <li><a href="#contact" class="nav__cta">Get in Touch</a></li>
+      </ul>
+    </div>
+  </nav>
+  </header>
+
+  <header class="hero" id="hero">
+    <div class="hero__grid"></div>
+
+    <div class="hero__scene" aria-hidden="true">
+      <div class="scene-3d" id="scene3d">
+        <div class="shape-3d shape-3d--cube">
+          <div class="cube">
+            <div class="cube__face cube__face--front"></div>
+            <div class="cube__face cube__face--back"></div>
+            <div class="cube__face cube__face--right"></div>
+            <div class="cube__face cube__face--left"></div>
+            <div class="cube__face cube__face--top"></div>
+            <div class="cube__face cube__face--bottom"></div>
+          </div>
+        </div>
+        <div class="shape-3d shape-3d--ring">
+          <div class="ring"></div>
+        </div>
+        <div class="shape-3d shape-3d--diamond">
+          <div class="diamond">
+            <div class="diamond__face diamond__face--top"></div>
+            <div class="diamond__face diamond__face--bottom"></div>
+          </div>
+        </div>
+        <div class="shape-3d shape-3d--sphere">
+          <div class="sphere">
+            <div class="sphere__layer"></div>
+            <div class="sphere__layer"></div>
+            <div class="sphere__layer"></div>
+          </div>
+        </div>
+        <div class="shape-3d shape-3d--pyramid">
+          <div class="pyramid">
+            <div class="pyramid__face pyramid__face--1"></div>
+            <div class="pyramid__face pyramid__face--2"></div>
+            <div class="pyramid__face pyramid__face--3"></div>
+            <div class="pyramid__face pyramid__face--4"></div>
+          </div>
+        </div>
+        <div class="shape-3d shape-3d--hex">
+          <div class="hex-plate"></div>
+        </div>
+        <div class="shape-3d shape-3d--orbit">
+          <div class="orbit-system">
+            <div class="orbit-system__ring"></div>
+            <div class="orbit-system__dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero__layout">
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        Execution-Driven Development
+      </div>
+      <h1 class="hero__title">
+        <span class="hero__title-line" data-text="Software Doctors">Software Doctors</span>
+      </h1>
+      <p class="hero__tagline">"We are operating systems."</p>
+      <p class="hero__desc">
+        <b>Do you have a side project idea? Let's build it for you.</b> <br> We build and deliver real software solutions. Clients bring the vision — we execute it from concept to a finished product.
+      </p>
+      <div class="hero__actions">
+        <a href="#services" class="btn btn--primary">Our Services</a>
+        <a href="#contact" class="btn btn--ghost">Start a Project</a>
+      </div>
+      <div class="hero__stats hero__stats--3d">
+        <div class="hero__stat tilt-card">
+          <span class="hero__stat-value">8</span>
+          <span class="hero__stat-label">Core Services</span>
+        </div>
+        <div class="hero__stat tilt-card">
+          <span class="hero__stat-value">E2E</span>
+          <span class="hero__stat-label">Full Delivery</span>
+        </div>
+        <div class="hero__stat tilt-card">
+          <span class="hero__stat-value">100%</span>
+          <span class="hero__stat-label">Execution Focus</span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </header>
+
+  <section class="section" id="overview">
+    <div class="section-3d" aria-hidden="true">
+      <div class="floater-3d floater-3d--cube" data-speed="0.3"></div>
+      <div class="floater-3d floater-3d--ring" data-speed="0.15"></div>
+    </div>
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Company Overview</span>
+        <h2 class="section__title">Built to Execute</h2>
+      </div>
+      <div class="overview__grid">
+        <div class="overview__main tilt-card">
+          <p class="lead">
+            Software Doctors is an execution-driven software development company focused on building and delivering real software solutions for clients.
+          </p>
+          <p>
+            Our focus is simple: clients bring the vision, and we execute it.
+          </p>
+          <p>
+            Software Doctors partners with businesses, startups, and organizations that need capable development teams to take ownership of software projects and deliver working solutions from concept to production ready software.
+          </p>
+        </div>
+        <div class="overview__cards">
+          <div class="card card--accent tilt-card">
+            <div class="card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Mission</h3>
+            <p>To execute and deliver high-quality software solutions that transform client ideas into functional, scalable, and impactful digital products.</p>
+          </div>
+          <div class="card card--accent tilt-card">
+            <div class="card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Vision</h3>
+            <p>To become a leading execution-focused software development company known for delivering reliable technology solutions that power modern businesses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="identity">
+    <div class="section-3d" aria-hidden="true">
+      <div class="floater-3d floater-3d--diamond" data-speed="0.25"></div>
+      <div class="floater-3d floater-3d--sphere" data-speed="0.1"></div>
+    </div>
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__label">Core Identity</span>
+        <h2 class="section__title">Software Doctors Exists to Build</h2>
+        <p class="section__subtitle">We are not consultants. We are builders, engineers, and delivery partners.</p>
+      </div>
+      <div class="identity__grid">
+        <div class="identity__item tilt-card">
+          <span class="identity__number">01</span>
+          <h3>Taking ownership of software execution</h3>
+        </div>
+        <div class="identity__item tilt-card">
+          <span class="identity__number">02</span>
+          <h3>Delivering complete software projects</h3>
+        </div>
+        <div class="identity__item tilt-card">
+          <span class="identity__number">03</span>
+          <h3>Building systems that solve operational problems</h3>
+        </div>
+        <div class="identity__item tilt-card">
+          <span class="identity__number">04</span>
+          <h3>Turning concepts into production-ready solutions</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section-3d" aria-hidden="true">
+      <div class="floater-3d floater-3d--hex" data-speed="0.2"></div>
+      <div class="floater-3d floater-3d--pyramid" data-speed="0.35"></div>
+      <div class="floater-3d floater-3d--orbit" data-speed="0.12"></div>
+    </div>
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Services Offered</span>
+        <h2 class="section__title">What We Deliver</h2>
+        <p class="section__subtitle">End-to-end software execution across every layer of your stack.</p>
+      </div>
+      <div class="services__grid">
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">01</span>
+          <h3>Software Project Delivery</h3>
+          <p>End-to-end execution of client software projects through dedicated development teams.</p>
+          <div class="service-card__details">
+            <div class="service-card__col">
+              <h4>Clients provide</h4>
+              <ul>
+                <li>The business idea</li>
+                <li>Project requirements</li>
+                <li>Operational goals</li>
+              </ul>
+            </div>
+            <div class="service-card__col">
+              <h4>We deliver</h4>
+              <ul>
+                <li>System architecture</li>
+                <li>Software development</li>
+                <li>Testing and deployment</li>
+                <li>Ongoing improvements</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">02</span>
+          <h3>Custom Software Development</h3>
+          <p>Building tailored software solutions designed specifically for client business operations and objectives.</p>
+          <ul class="service-card__list">
+            <li>Enterprise systems</li>
+            <li>Business process platforms</li>
+            <li>Workflow automation tools</li>
+            <li>Internal management systems</li>
+          </ul>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">03</span>
+          <h3>Web Application Development</h3>
+          <p>Designing and developing scalable and modern web-based platforms.</p>
+          <ul class="service-card__list">
+            <li>Client portals</li>
+            <li>SaaS products</li>
+            <li>Dashboards</li>
+            <li>Booking systems</li>
+            <li>Administrative platforms</li>
+          </ul>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">04</span>
+          <h3>Mobile Application Development</h3>
+          <p>Developing mobile applications that support business operations and customer engagement.</p>
+          <ul class="service-card__list">
+            <li>Android applications</li>
+            <li>iOS applications</li>
+            <li>Service platforms</li>
+            <li>Operational mobile systems</li>
+          </ul>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">05</span>
+          <h3>Dedicated Development Teams</h3>
+          <p>Providing skilled software engineers and technical teams dedicated to executing client projects efficiently and professionally.</p>
+          <ul class="service-card__list">
+            <li>Agile delivery</li>
+            <li>Full project ownership</li>
+            <li>Collaborative execution</li>
+            <li>Scalable engineering teams</li>
+          </ul>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">06</span>
+          <h3>System Modernization</h3>
+          <p>Rebuilding and improving outdated systems into modern, scalable, and efficient platforms.</p>
+          <ul class="service-card__list">
+            <li>Legacy upgrades</li>
+            <li>Database restructuring</li>
+            <li>Performance optimization</li>
+            <li>User experience improvements</li>
+          </ul>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">07</span>
+          <h3>API & Systems Integration</h3>
+          <p>Integrating software systems to improve automation, connectivity, and operational efficiency.</p>
+          <ul class="service-card__list">
+            <li>Third-party integrations</li>
+            <li>Payment systems</li>
+            <li>ERP/CRM integrations</li>
+            <li>Cloud integrations</li>
+          </ul>
+        </article>
+
+        <article class="service-card tilt-card">
+          <span class="service-card__num">08</span>
+          <h3>Software Maintenance & Continuous Delivery</h3>
+          <p>Supporting and improving systems after deployment to ensure long-term reliability and growth.</p>
+          <ul class="service-card__list">
+            <li>Bug fixes</li>
+            <li>Feature enhancements</li>
+            <li>Performance monitoring</li>
+            <li>Technical support</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--dark" id="different">
+    <div class="section-3d" aria-hidden="true">
+      <div class="floater-3d floater-3d--cube" data-speed="0.18"></div>
+      <div class="floater-3d floater-3d--ring" data-speed="0.28"></div>
+    </div>
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__label">What Makes Us Different</span>
+        <h2 class="section__title">Execution Over Advisory</h2>
+      </div>
+      <div class="different__grid">
+        <div class="different__item tilt-card">
+          <div class="different__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <p>Execution-focused delivery model</p>
+        </div>
+        <div class="different__item tilt-card">
+          <div class="different__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <p>Dedicated software engineering teams</p>
+        </div>
+        <div class="different__item tilt-card">
+          <div class="different__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </div>
+          <p>Real project ownership</p>
+        </div>
+        <div class="different__item tilt-card">
+          <div class="different__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <p>End-to-end software delivery</p>
+        </div>
+        <div class="different__item tilt-card">
+          <div class="different__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+          </div>
+          <p>Scalable technical execution</p>
+        </div>
+        <div class="different__item tilt-card">
+          <div class="different__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </div>
+          <p>Solutions built for real operational impact</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="philosophy">
+    <div class="philosophy__scene" aria-hidden="true">
+      <div class="philosophy-orbit">
+        <div class="philosophy-orbit__ring philosophy-orbit__ring--1"></div>
+        <div class="philosophy-orbit__ring philosophy-orbit__ring--2"></div>
+        <div class="philosophy-orbit__core">
+          <div class="mini-cube">
+            <div class="mini-cube__face mini-cube__face--f"></div>
+            <div class="mini-cube__face mini-cube__face--b"></div>
+            <div class="mini-cube__face mini-cube__face--r"></div>
+            <div class="mini-cube__face mini-cube__face--l"></div>
+            <div class="mini-cube__face mini-cube__face--t"></div>
+            <div class="mini-cube__face mini-cube__face--bo"></div>
+          </div>
+        </div>
+        <div class="philosophy-orbit__satellite"></div>
+      </div>
+    </div>
+    <div class="container philosophy__inner tilt-card">
+      <blockquote class="philosophy__quote">
+        "We are operating systems."
+      </blockquote>
+      <p class="philosophy__label">Brand Philosophy</p>
+    </div>
+  </section>
+
+  <section class="section section--canvas" id="contact">
+    <div class="container">
+      <div class="contact__panel">
+        <div class="contact__grid">
+          <div class="contact__info">
+            <span class="contact__label">Get in Touch</span>
+            <h2 class="contact__title">Ready to Build?</h2>
+            <p class="contact__lead">
+              Bring your vision. We'll take ownership of the execution and deliver working software from concept to deployment.
+            </p>
+            <div class="contact__details">
+              <a href="mailto:thato.dikobo@softwaredoctors.co.za" class="contact__link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                thato.dikobo@softwaredoctors.co.za
+              </a>
+              <a href="tel:+27645173803" class="contact__link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                064 517 3803
+              </a>
+            </div>
+          </div>
+          <form class="contact__form" id="contactForm">
+            <div class="form__group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required placeholder="you@company.com">
+            </div>
+            <div class="form__group">
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Tell us about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn--canvas btn--full">Send Message</button>
+          </form>
+        </div>
+        <div class="contact__cork" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-icon">SD</span>
+        <span>Software Doctors</span>
+      </div>
+      <p class="footer__tagline">"We are operating systems."</p>
+      <p class="footer__copy">&copy; 2026 Software Doctors. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
